@@ -1,0 +1,120 @@
+C:\Users\P\Desktop\Econtact\Econtact\bin\Debug\net8.0-windows\Econtact.exe
+C:\Users\P\Desktop\Econtact\Econtact\bin\Debug\net8.0-windows\Econtact.deps.json
+C:\Users\P\Desktop\Econtact\Econtact\bin\Debug\net8.0-windows\Econtact.runtimeconfig.json
+C:\Users\P\Desktop\Econtact\Econtact\bin\Debug\net8.0-windows\Econtact.dll
+C:\Users\P\Desktop\Econtact\Econtact\bin\Debug\net8.0-windows\Econtact.pdb
+C:\Users\P\Desktop\Econtact\Econtact\obj\Debug\net8.0-windows\Econtact.Econtact.resources
+C:\Users\P\Desktop\Econtact\Econtact\obj\Debug\net8.0-windows\Econtact.csproj.GenerateResource.cache
+C:\Users\P\Desktop\Econtact\Econtact\obj\Debug\net8.0-windows\Econtact.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\P\Desktop\Econtact\Econtact\obj\Debug\net8.0-windows\Econtact.AssemblyInfoInputs.cache
+C:\Users\P\Desktop\Econtact\Econtact\obj\Debug\net8.0-windows\Econtact.AssemblyInfo.cs
+C:\Users\P\Desktop\Econtact\Econtact\obj\Debug\net8.0-windows\Econtact.csproj.CoreCompileInputs.cache
+C:\Users\P\Desktop\Econtact\Econtact\obj\Debug\net8.0-windows\Econtact.dll
+C:\Users\P\Desktop\Econtact\Econtact\obj\Debug\net8.0-windows\refint\Econtact.dll
+C:\Users\P\Desktop\Econtact\Econtact\obj\Debug\net8.0-windows\Econtact.pdb
+C:\Users\P\Desktop\Econtact\Econtact\obj\Debug\net8.0-windows\Econtact.genruntimeconfig.cache
+C:\Users\P\Desktop\Econtact\Econtact\obj\Debug\net8.0-windows\ref\Econtact.dll
+C:\Users\P\Desktop\My First Work\Econtact\bin\Debug\net8.0-windows\Econtact.exe
+C:\Users\P\Desktop\My First Work\Econtact\bin\Debug\net8.0-windows\Econtact.deps.json
+C:\Users\P\Desktop\My First Work\Econtact\bin\Debug\net8.0-windows\Econtact.runtimeconfig.json
+C:\Users\P\Desktop\My First Work\Econtact\bin\Debug\net8.0-windows\Econtact.dll
+C:\Users\P\Desktop\My First Work\Econtact\bin\Debug\net8.0-windows\Econtact.pdb
+C:\Users\P\Desktop\My First Work\Econtact\obj\Debug\net8.0-windows\Econtact.Econtact.resources
+C:\Users\P\Desktop\My First Work\Econtact\obj\Debug\net8.0-windows\Econtact.csproj.GenerateResource.cache
+C:\Users\P\Desktop\My First Work\Econtact\obj\Debug\net8.0-windows\Econtact.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\P\Desktop\My First Work\Econtact\obj\Debug\net8.0-windows\Econtact.AssemblyInfoInputs.cache
+C:\Users\P\Desktop\My First Work\Econtact\obj\Debug\net8.0-windows\Econtact.AssemblyInfo.cs
+C:\Users\P\Desktop\My First Work\Econtact\obj\Debug\net8.0-windows\Econtact.csproj.CoreCompileInputs.cache
+C:\Users\P\Desktop\My First Work\Econtact\obj\Debug\net8.0-windows\Econtact.dll
+C:\Users\P\Desktop\My First Work\Econtact\obj\Debug\net8.0-windows\refint\Econtact.dll
+C:\Users\P\Desktop\My First Work\Econtact\obj\Debug\net8.0-windows\Econtact.pdb
+C:\Users\P\Desktop\My First Work\Econtact\obj\Debug\net8.0-windows\Econtact.genruntimeconfig.cache
+C:\Users\P\Desktop\My First Work\Econtact\obj\Debug\net8.0-windows\ref\Econtact.dll
+C:\Users\P\Desktop\My First Work\Econtact\obj\Debug\net8.0-windows\Econtact.Properties.Resources.resources
+C:\Users\P\Desktop\My First Work\Econtact\obj\Debug\net8.0-windows\Econtact.csproj.AssemblyReference.cache
+C:\Users\P\Desktop\My First Work\Econtact\bin\Debug\net8.0-windows\Econtact.dll.config
+C:\Users\P\Desktop\My First Work\Econtact\bin\Debug\net8.0-windows\System.Data.SqlClient.dll
+C:\Users\P\Desktop\My First Work\Econtact\bin\Debug\net8.0-windows\runtimes\win-arm64\native\sni.dll
+C:\Users\P\Desktop\My First Work\Econtact\bin\Debug\net8.0-windows\runtimes\win-x64\native\sni.dll
+C:\Users\P\Desktop\My First Work\Econtact\bin\Debug\net8.0-windows\runtimes\win-x86\native\sni.dll
+C:\Users\P\Desktop\My First Work\Econtact\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\P\Desktop\My First Work\Econtact\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\P\Desktop\My First Work\Econtact\obj\Debug\net8.0-windows\Econtact.csproj.Up2Date
+C:\Users\P\Desktop\See-sharp\My First Work\Econtact\bin\Debug\net8.0-windows\Econtact.exe
+C:\Users\P\Desktop\See-sharp\My First Work\Econtact\bin\Debug\net8.0-windows\Econtact.dll.config
+C:\Users\P\Desktop\See-sharp\My First Work\Econtact\bin\Debug\net8.0-windows\Econtact.deps.json
+C:\Users\P\Desktop\See-sharp\My First Work\Econtact\bin\Debug\net8.0-windows\Econtact.runtimeconfig.json
+C:\Users\P\Desktop\See-sharp\My First Work\Econtact\bin\Debug\net8.0-windows\Econtact.dll
+C:\Users\P\Desktop\See-sharp\My First Work\Econtact\bin\Debug\net8.0-windows\Econtact.pdb
+C:\Users\P\Desktop\See-sharp\My First Work\Econtact\bin\Debug\net8.0-windows\System.Data.SqlClient.dll
+C:\Users\P\Desktop\See-sharp\My First Work\Econtact\bin\Debug\net8.0-windows\runtimes\win-arm64\native\sni.dll
+C:\Users\P\Desktop\See-sharp\My First Work\Econtact\bin\Debug\net8.0-windows\runtimes\win-x64\native\sni.dll
+C:\Users\P\Desktop\See-sharp\My First Work\Econtact\bin\Debug\net8.0-windows\runtimes\win-x86\native\sni.dll
+C:\Users\P\Desktop\See-sharp\My First Work\Econtact\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\P\Desktop\See-sharp\My First Work\Econtact\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\P\Desktop\See-sharp\My First Work\Econtact\obj\Debug\net8.0-windows\Econtact.csproj.AssemblyReference.cache
+C:\Users\P\Desktop\See-sharp\My First Work\Econtact\obj\Debug\net8.0-windows\Econtact.Econtact.resources
+C:\Users\P\Desktop\See-sharp\My First Work\Econtact\obj\Debug\net8.0-windows\Econtact.Properties.Resources.resources
+C:\Users\P\Desktop\See-sharp\My First Work\Econtact\obj\Debug\net8.0-windows\Econtact.csproj.GenerateResource.cache
+C:\Users\P\Desktop\See-sharp\My First Work\Econtact\obj\Debug\net8.0-windows\Econtact.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\P\Desktop\See-sharp\My First Work\Econtact\obj\Debug\net8.0-windows\Econtact.AssemblyInfoInputs.cache
+C:\Users\P\Desktop\See-sharp\My First Work\Econtact\obj\Debug\net8.0-windows\Econtact.AssemblyInfo.cs
+C:\Users\P\Desktop\See-sharp\My First Work\Econtact\obj\Debug\net8.0-windows\Econtact.csproj.CoreCompileInputs.cache
+C:\Users\P\Desktop\See-sharp\My First Work\Econtact\obj\Debug\net8.0-windows\Econtact.csproj.Up2Date
+C:\Users\P\Desktop\See-sharp\My First Work\Econtact\obj\Debug\net8.0-windows\Econtact.dll
+C:\Users\P\Desktop\See-sharp\My First Work\Econtact\obj\Debug\net8.0-windows\refint\Econtact.dll
+C:\Users\P\Desktop\See-sharp\My First Work\Econtact\obj\Debug\net8.0-windows\Econtact.pdb
+C:\Users\P\Desktop\See-sharp\My First Work\Econtact\obj\Debug\net8.0-windows\Econtact.genruntimeconfig.cache
+C:\Users\P\Desktop\See-sharp\My First Work\Econtact\obj\Debug\net8.0-windows\ref\Econtact.dll
+C:\Users\DE-PRINCE LAPTOPS\Desktop\See-sharp\My First Work\Econtact\bin\Debug\net8.0-windows\Econtact.exe
+C:\Users\DE-PRINCE LAPTOPS\Desktop\See-sharp\My First Work\Econtact\bin\Debug\net8.0-windows\Econtact.dll.config
+C:\Users\DE-PRINCE LAPTOPS\Desktop\See-sharp\My First Work\Econtact\bin\Debug\net8.0-windows\Econtact.deps.json
+C:\Users\DE-PRINCE LAPTOPS\Desktop\See-sharp\My First Work\Econtact\bin\Debug\net8.0-windows\Econtact.runtimeconfig.json
+C:\Users\DE-PRINCE LAPTOPS\Desktop\See-sharp\My First Work\Econtact\bin\Debug\net8.0-windows\Econtact.dll
+C:\Users\DE-PRINCE LAPTOPS\Desktop\See-sharp\My First Work\Econtact\bin\Debug\net8.0-windows\Econtact.pdb
+C:\Users\DE-PRINCE LAPTOPS\Desktop\See-sharp\My First Work\Econtact\bin\Debug\net8.0-windows\System.Data.SqlClient.dll
+C:\Users\DE-PRINCE LAPTOPS\Desktop\See-sharp\My First Work\Econtact\bin\Debug\net8.0-windows\runtimes\win-arm64\native\sni.dll
+C:\Users\DE-PRINCE LAPTOPS\Desktop\See-sharp\My First Work\Econtact\bin\Debug\net8.0-windows\runtimes\win-x64\native\sni.dll
+C:\Users\DE-PRINCE LAPTOPS\Desktop\See-sharp\My First Work\Econtact\bin\Debug\net8.0-windows\runtimes\win-x86\native\sni.dll
+C:\Users\DE-PRINCE LAPTOPS\Desktop\See-sharp\My First Work\Econtact\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\DE-PRINCE LAPTOPS\Desktop\See-sharp\My First Work\Econtact\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\DE-PRINCE LAPTOPS\Desktop\See-sharp\My First Work\Econtact\obj\Debug\net8.0-windows\Econtact.csproj.AssemblyReference.cache
+C:\Users\DE-PRINCE LAPTOPS\Desktop\See-sharp\My First Work\Econtact\obj\Debug\net8.0-windows\Econtact.Econtact.resources
+C:\Users\DE-PRINCE LAPTOPS\Desktop\See-sharp\My First Work\Econtact\obj\Debug\net8.0-windows\Econtact.Properties.Resources.resources
+C:\Users\DE-PRINCE LAPTOPS\Desktop\See-sharp\My First Work\Econtact\obj\Debug\net8.0-windows\Econtact.csproj.GenerateResource.cache
+C:\Users\DE-PRINCE LAPTOPS\Desktop\See-sharp\My First Work\Econtact\obj\Debug\net8.0-windows\Econtact.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DE-PRINCE LAPTOPS\Desktop\See-sharp\My First Work\Econtact\obj\Debug\net8.0-windows\Econtact.AssemblyInfoInputs.cache
+C:\Users\DE-PRINCE LAPTOPS\Desktop\See-sharp\My First Work\Econtact\obj\Debug\net8.0-windows\Econtact.AssemblyInfo.cs
+C:\Users\DE-PRINCE LAPTOPS\Desktop\See-sharp\My First Work\Econtact\obj\Debug\net8.0-windows\Econtact.csproj.CoreCompileInputs.cache
+C:\Users\DE-PRINCE LAPTOPS\Desktop\See-sharp\My First Work\Econtact\obj\Debug\net8.0-windows\Econtact.csproj.Up2Date
+C:\Users\DE-PRINCE LAPTOPS\Desktop\See-sharp\My First Work\Econtact\obj\Debug\net8.0-windows\Econtact.dll
+C:\Users\DE-PRINCE LAPTOPS\Desktop\See-sharp\My First Work\Econtact\obj\Debug\net8.0-windows\refint\Econtact.dll
+C:\Users\DE-PRINCE LAPTOPS\Desktop\See-sharp\My First Work\Econtact\obj\Debug\net8.0-windows\Econtact.pdb
+C:\Users\DE-PRINCE LAPTOPS\Desktop\See-sharp\My First Work\Econtact\obj\Debug\net8.0-windows\Econtact.genruntimeconfig.cache
+C:\Users\DE-PRINCE LAPTOPS\Desktop\See-sharp\My First Work\Econtact\obj\Debug\net8.0-windows\ref\Econtact.dll
+J:\See-sharp\My First Work\Econtact\bin\Debug\net8.0-windows\Econtact.exe
+J:\See-sharp\My First Work\Econtact\bin\Debug\net8.0-windows\Econtact.dll.config
+J:\See-sharp\My First Work\Econtact\bin\Debug\net8.0-windows\Econtact.deps.json
+J:\See-sharp\My First Work\Econtact\bin\Debug\net8.0-windows\Econtact.runtimeconfig.json
+J:\See-sharp\My First Work\Econtact\bin\Debug\net8.0-windows\Econtact.dll
+J:\See-sharp\My First Work\Econtact\bin\Debug\net8.0-windows\Econtact.pdb
+J:\See-sharp\My First Work\Econtact\bin\Debug\net8.0-windows\System.Data.SqlClient.dll
+J:\See-sharp\My First Work\Econtact\bin\Debug\net8.0-windows\runtimes\win-arm64\native\sni.dll
+J:\See-sharp\My First Work\Econtact\bin\Debug\net8.0-windows\runtimes\win-x64\native\sni.dll
+J:\See-sharp\My First Work\Econtact\bin\Debug\net8.0-windows\runtimes\win-x86\native\sni.dll
+J:\See-sharp\My First Work\Econtact\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\System.Data.SqlClient.dll
+J:\See-sharp\My First Work\Econtact\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Data.SqlClient.dll
+J:\See-sharp\My First Work\Econtact\obj\Debug\net8.0-windows\Econtact.csproj.AssemblyReference.cache
+J:\See-sharp\My First Work\Econtact\obj\Debug\net8.0-windows\Econtact.Econtact.resources
+J:\See-sharp\My First Work\Econtact\obj\Debug\net8.0-windows\Econtact.Properties.Resources.resources
+J:\See-sharp\My First Work\Econtact\obj\Debug\net8.0-windows\Econtact.csproj.GenerateResource.cache
+J:\See-sharp\My First Work\Econtact\obj\Debug\net8.0-windows\Econtact.GeneratedMSBuildEditorConfig.editorconfig
+J:\See-sharp\My First Work\Econtact\obj\Debug\net8.0-windows\Econtact.AssemblyInfoInputs.cache
+J:\See-sharp\My First Work\Econtact\obj\Debug\net8.0-windows\Econtact.AssemblyInfo.cs
+J:\See-sharp\My First Work\Econtact\obj\Debug\net8.0-windows\Econtact.csproj.CoreCompileInputs.cache
+J:\See-sharp\My First Work\Econtact\obj\Debug\net8.0-windows\Econtact.csproj.Up2Date
+J:\See-sharp\My First Work\Econtact\obj\Debug\net8.0-windows\Econtact.dll
+J:\See-sharp\My First Work\Econtact\obj\Debug\net8.0-windows\refint\Econtact.dll
+J:\See-sharp\My First Work\Econtact\obj\Debug\net8.0-windows\Econtact.pdb
+J:\See-sharp\My First Work\Econtact\obj\Debug\net8.0-windows\Econtact.genruntimeconfig.cache
+J:\See-sharp\My First Work\Econtact\obj\Debug\net8.0-windows\ref\Econtact.dll
